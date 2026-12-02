@@ -7,7 +7,7 @@
 - **[安卓客户端下载](https://github.com/blake316026-byte/social-workspace-releases/releases/download/v0.4.0/SocialWorkspace-0.4.0-Android.apk)** — Android 8.0+，APK 试用版
 - **[iPhone 网页版 / PWA](https://blakemac-mini.tail715773.ts.net/mobile/)** — Safari 打开 → 分享 → 添加到主屏幕
 
-使用管理员分配的账号和密码登录，点击“添加账号”，分别关联每个 WhatsApp 号码。自动读取 WhatsApp 个人资料名作为标签，保留手动改名；支持排序和新消息红标，每处最多 20 个；手机普通版可继续使用。原有登录保留为“账号 1”。
+使用管理员分配的账号和密码登录，点击“添加账号”，分别关联每个 WhatsApp 号码。自动读取 WhatsApp 个人资料名作为标签，保留手动改名；支持排序和新消息红标，每处最多 20 个；手机普通版可继续使用。原有登录资料继续保留。
 
 [查看更新记录](https://github.com/blake316026-byte/social-workspace-releases/releases)
 
