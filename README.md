@@ -1,30 +1,25 @@
-# 社交工作台
+# 下载社交工作台
 
-WhatsApp 浏览器客户端，提供账号授权、自动翻译、翻译并发送和会话总结。
+### [打开四平台下载页面 →](https://blake316026-byte.github.io/social-workspace-releases/)
 
-本仓库只发布安装包与使用说明。项目源码保存在私有仓库。
+- **[Mac 下载](https://github.com/blake316026-byte/social-workspace-releases/releases/download/v0.2.0/SocialWorkspace-0.2.0-macOS-universal.dmg)** — macOS 14+，Apple 芯片 / Intel 通用
+- **[Windows 下载](https://github.com/blake316026-byte/social-workspace-releases/releases/download/v0.2.0/SocialWorkspace-0.2.0-Windows-x64-Setup.exe)** — Windows 10 / 11，64 位
+- **[安卓客户端下载](https://github.com/blake316026-byte/social-workspace-releases/releases/download/v0.3.0/SocialWorkspace-0.3.0-Android.apk)** — Android 8.0+，APK 试用版
+- **[iPhone 网页版 / PWA](https://blakemac-mini.tail715773.ts.net/mobile/)** — Safari 打开 → 分享 → 添加到主屏幕
 
-## 下载
+使用管理员分配的账号和密码登录，再关联自己的 WhatsApp。手机普通版可继续使用。
 
-请在 [Releases](https://github.com/blake316026-byte/social-workspace-releases/releases) 下载对应系统的安装包，并核对同一发布中的 SHA256SUMS.txt。
+[查看更新记录](https://github.com/blake316026-byte/social-workspace-releases/releases)
 
-- Windows：64 位 x64 安装程序，按当前用户安装。
-- macOS：macOS 14 或更新版本，Apple 芯片与 Intel 通用 DMG。
+<details>
+<summary>使用范围与版本说明</summary>
 
-## 使用
+- 文字聊天、自动翻译、可编辑回复预览、翻译并发送、总结及已同步历史查询。
+- 手机版的图片、语音、视频和通话请使用手机 WhatsApp；完整历史范围取决于 WhatsApp 同步。
+- 手机试用版为 v0.3.0；Mac / Windows 保留 v0.2.0。手机实机安装、关联及真实送达待试用确认。
+- 账号、语言和调用记录由管理后台统一管理。后台在 Mac-Blake 运行，该 Mac 需要保持联网和运行。
+- 安装包公开，源码私有；安装包不含管理员密码、Codex 凭据或 WhatsApp 登录资料。
+- Mac / Windows 暂无商业签名/公证，可能出现系统来源提示。仅从本仓库下载并核对 Release 的 SHA256 校验文件；不要关闭系统安全防护。
+- 本项目与 Meta / WhatsApp 无隶属关系。手机聊天使用关联设备适配，WhatsApp 更新可能影响连接。
 
-1. 安装并打开社交工作台。
-2. 使用管理员分配的工作台账号和密码登录；下载客户端不等于获得使用授权。
-3. 在手机 WhatsApp 的“关联设备”中扫码，进入自己的聊天。
-4. 打开聊天后自动显示译文。输入中文，选择发送语言，点击“翻译并发送”会直接发送；也可先生成和修改译文。
-5. 送达状态以 WhatsApp 回执为准。总结范围是网页当前已加载的文字。
-
-账号、阅读语言和调用记录由管理员在后台统一管理，客户端不提供设置页。后台连接地址已内置。
-
-## 当前版本说明
-
-这是试用发布，尚未购买 Apple Developer ID/公证和 Windows 代码签名证书。首次安装可能出现系统的发布者或来源提示。仅从本仓库下载，并核对校验值；不要关闭系统安全防护。
-
-客户端需要联网，授权与 AI 服务依赖管理员运行的后台。WhatsApp 手机和网页版的可用功能以 WhatsApp 为准。本项目与 Meta/WhatsApp 无隶属关系；页面更新可能影响翻译叠层。
-
-安装包不包含管理员密码、Codex 凭据或任何人的 WhatsApp 登录资料。
+</details>
