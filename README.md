@@ -2,29 +2,29 @@
 
 ### [打开四平台下载页面 →](https://blake316026-byte.github.io/social-workspace-releases/)
 
-- **[Mac 下载](https://github.com/blake316026-byte/social-workspace-releases/releases/download/v0.4.0/SocialWorkspace-0.4.0-macOS-universal.dmg)** — macOS 14+，Apple 芯片 / Intel 通用
-- **[Windows 下载](https://github.com/blake316026-byte/social-workspace-releases/releases/download/v0.4.0/SocialWorkspace-0.4.0-Windows-x64-Setup.exe)** — Windows 10 / 11，64 位
-- **[安卓客户端下载](https://github.com/blake316026-byte/social-workspace-releases/releases/download/v0.4.2/SocialWorkspace-0.4.2-Android.apk)** — Android 8.0+，v0.4.2 APK，修复键盘遮挡和排版
-- **[iPhone 网页版 / PWA](https://blakemac-mini.tail715773.ts.net/mobile/)** — Safari 打开 → 分享 → 添加到主屏幕
+- **[Mac 下载](https://github.com/blake316026-byte/social-workspace-releases/releases/download/v0.5.0/SocialWorkspace-0.5.0-macOS-universal.dmg)** — v0.5.0，macOS 14+，Apple 芯片 / Intel 通用
+- **[Windows 下载](https://github.com/blake316026-byte/social-workspace-releases/releases/download/v0.5.0/SocialWorkspace-0.5.0-Windows-x64-Setup.exe)** — v0.5.0，Windows 10 / 11，64 位
+- **[安卓客户端下载](https://github.com/blake316026-byte/social-workspace-releases/releases/download/v0.5.0/SocialWorkspace-0.5.0-Android.apk)** — v0.5.0，Android 8.0+，可覆盖安装
+- **[iPhone 网页版 / PWA](https://blakemac-mini.tail715773.ts.net/mobile/)** — 已更新，Safari 打开 → 分享 → 添加到主屏幕
 
-使用管理员分配的账号和密码登录，点击“添加账号”，分别关联每个 WhatsApp 号码。自动读取 WhatsApp 个人资料名作为标签，保留手动改名；支持排序和新消息红标，每处最多 20 个；手机普通版可继续使用。原有登录资料继续保留。
+使用管理员分配的账号和密码登录。电脑点击“添加”，选择 WhatsApp 或 Instagram，进入对应登录页。标签显示 WS / IG 和账号名，支持切换、消息提醒、排序、独立窗口及移除。手机普通版 WhatsApp 可继续使用。
 
-安卓 v0.4.2 修复键盘遮挡输入区及状态栏、导航栏重叠，并保留截图功能。下载后直接覆盖安装，无需卸载旧版。
+打开具体聊天后，账号红标立即更新；点击账号或聊天列表不会清除其他未读消息。Android 保留键盘与输入区修复，允许截图；直接覆盖安装。已安装的 iPhone 网页版重新打开或刷新即可更新。
 
-[查看更新记录](https://github.com/blake316026-byte/social-workspace-releases/releases)
+[查看 v0.5.0 更新记录与校验文件](https://github.com/blake316026-byte/social-workspace-releases/releases/tag/v0.5.0)
 
 <details>
-<summary>使用范围与版本说明</summary>
+<summary>使用范围与验证说明</summary>
 
-- Mac / Windows 可把账号拖出为独立窗口，也可点“独立窗口”；关闭或合并后回到主窗口，保留草稿。拖拽手势与手机触屏排序仍待实机确认。
-- 管理后台新增“社交语料”：按同事、账号、来源统计、搜索已归档聊天文字。只收录已加载或已同步消息，不代表完整 WhatsApp 历史；当前未启动训练。
-- 文字聊天、自动翻译、可编辑回复预览、翻译并发送、总结及已同步历史查询。
-- 手机版的图片、语音、视频和通话请使用手机 WhatsApp；完整历史范围取决于 WhatsApp 同步。
-- v0.4.0 全平台增加多账号。桌面账号在当前电脑独立保存；Android 和 iPhone 共用手机后台账号列表，桌面与手机需要分别关联。
-- 已检查 Mac 原账号保持与切换、手机双账号界面和数据隔离；Windows 构建及启动检查通过。多个真实号码的关联和送达仍需在各设备确认。
+- 手机 Instagram 自动发现同一工作台用户已登录的电脑账号，聊天同步和发送需要对应电脑客户端保持运行。手机 WhatsApp 与桌面网页可能需要分别关联。
+- 支持已同步文字聊天、自动翻译、可编辑回复预览、翻译并发送、中文总结及历史查询。图片、语音、视频和通话请使用平台原生 App；历史范围取决于已加载或同步的消息。
+- 移除电脑标签需确认，只移除当前客户端的该账号入口；不会删除平台账号或已归档聊天。
+- 社交语料按同事、账号和来源统计已归档文字，不代表完整平台历史；当前未启动训练。
+- 已验证 Mac 标签和重开登录保持、受控 Instagram 双账号真实收发、翻译、总结及历史查询。用户已在 Android 实机确认双账号可见、输入区随键盘显示；Windows 已通过构建、启动、登录门槛及公网连接检查，尚未完成 Windows 实机扫码和真实收发验收。
+- “已提交、等待送达”表示尚无可靠送达证据，不代表对方已经收到。
 - 账号、语言和调用记录由管理后台统一管理。后台在 Mac-Blake 运行，该 Mac 需要保持联网和运行。
-- 安装包公开，源码私有；安装包不含管理员密码、Codex 凭据或 WhatsApp 登录资料。
-- Mac / Windows 暂无商业签名/公证，可能出现系统来源提示。仅从本仓库下载并核对 Release 的 SHA256 校验文件；不要关闭系统安全防护。
-- 本项目与 Meta / WhatsApp 无隶属关系。手机聊天使用关联设备适配，WhatsApp 更新可能影响连接。
+- 安装包公开，源码私有；安装包不含管理员密码、Codex 凭据或社交账号登录资料。
+- Mac / Windows 暂无商业签名/公证，可能出现系统来源提示。仅从本仓库下载并核对 SHA256 校验文件；不要关闭系统安全防护。
+- 本项目与 Meta / WhatsApp / Instagram 无隶属关系。平台网页或协议更新可能影响连接及翻译适配。
 
 </details>
