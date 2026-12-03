@@ -2,16 +2,18 @@
 
 ### [打开四平台下载页面 →](https://blake316026-byte.github.io/social-workspace-releases/)
 
-- **[Mac 下载](https://github.com/blake316026-byte/social-workspace-releases/releases/download/v0.6.0/SocialWorkspace-0.6.0-macOS-universal.dmg)** — v0.6.0，macOS 14+，Apple 芯片 / Intel 通用
-- **[Windows 下载](https://github.com/blake316026-byte/social-workspace-releases/releases/download/v0.6.0/SocialWorkspace-0.6.0-Windows-x64-Setup.exe)** — v0.6.0，Windows 10 / 11，64 位
+- **[Mac 下载](https://github.com/blake316026-byte/social-workspace-releases/releases/download/v0.6.1/SocialWorkspace-0.6.1-macOS-universal.dmg)** — v0.6.1，macOS 14+，Apple 芯片 / Intel 通用
+- **[Windows 下载](https://github.com/blake316026-byte/social-workspace-releases/releases/download/v0.6.1/SocialWorkspace-0.6.1-Windows-x64-Setup.exe)** — v0.6.1，Windows 10 / 11，64 位
 - **[安卓客户端下载](https://github.com/blake316026-byte/social-workspace-releases/releases/download/v0.6.0/SocialWorkspace-0.6.0-Android.apk)** — v0.6.0，Android 8.0+，可覆盖安装
 - **[iPhone 网页版 / PWA](https://samatayo.cyou/mobile/)** — 已更新，Safari 打开 → 分享 → 添加到主屏幕
+
+Mac / Windows v0.6.1：WhatsApp 和 Instagram 的引用文字与回复正文分别显示译文；截断引用标注“节选”。手机端保持当前版本，本轮未新增手机引用框译文。
 
 使用管理员分配的账号和密码登录。电脑点击“添加”，选择 WhatsApp 或 Instagram，进入对应登录页。标签显示 WS / IG 和账号名，支持切换、消息提醒、排序、独立窗口及移除。手机普通版 WhatsApp 可继续使用。
 
 打开具体聊天后，账号红标立即更新；点击账号或聊天列表不会清除其他未读消息。Android 保留键盘与输入区修复，允许截图；直接覆盖安装。iPhone 请用 Safari 打开新地址并重新添加到主屏幕。手机版首次打开新域名需要重新登录工作台，原有账号和已同步聊天保留。
 
-[查看 v0.6.0 更新记录与校验文件](https://github.com/blake316026-byte/social-workspace-releases/releases/tag/v0.6.0)
+[查看 v0.6.1 更新记录与校验文件](https://github.com/blake316026-byte/social-workspace-releases/releases/tag/v0.6.1)
 
 <details>
 <summary>使用范围与验证说明</summary>
