@@ -4,12 +4,12 @@
 
 - **[Mac 下载](https://github.com/blake316026-byte/social-workspace-releases/releases/download/v0.4.0/SocialWorkspace-0.4.0-macOS-universal.dmg)** — macOS 14+，Apple 芯片 / Intel 通用
 - **[Windows 下载](https://github.com/blake316026-byte/social-workspace-releases/releases/download/v0.4.0/SocialWorkspace-0.4.0-Windows-x64-Setup.exe)** — Windows 10 / 11，64 位
-- **[安卓客户端下载](https://github.com/blake316026-byte/social-workspace-releases/releases/download/v0.4.1/SocialWorkspace-0.4.1-Android.apk)** — Android 8.0+，v0.4.1 APK，修复无法截图
+- **[安卓客户端下载](https://github.com/blake316026-byte/social-workspace-releases/releases/download/v0.4.2/SocialWorkspace-0.4.2-Android.apk)** — Android 8.0+，v0.4.2 APK，修复键盘遮挡和排版
 - **[iPhone 网页版 / PWA](https://blakemac-mini.tail715773.ts.net/mobile/)** — Safari 打开 → 分享 → 添加到主屏幕
 
 使用管理员分配的账号和密码登录，点击“添加账号”，分别关联每个 WhatsApp 号码。自动读取 WhatsApp 个人资料名作为标签，保留手动改名；支持排序和新消息红标，每处最多 20 个；手机普通版可继续使用。原有登录资料继续保留。
 
-安卓 v0.4.1 已移除客户端的截图限制，下载后直接覆盖安装，无需卸载旧版。
+安卓 v0.4.2 修复键盘遮挡输入区及状态栏、导航栏重叠，并保留截图功能。下载后直接覆盖安装，无需卸载旧版。
 
 [查看更新记录](https://github.com/blake316026-byte/social-workspace-releases/releases)
 
