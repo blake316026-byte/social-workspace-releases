@@ -2,10 +2,12 @@
 
 ### [打开四平台下载页面 →](https://blake316026-byte.github.io/social-workspace-releases/)
 
-- **[Mac 下载](https://github.com/blake316026-byte/social-workspace-releases/releases/download/v0.7.0/SocialWorkspace-0.7.0-macOS-universal.dmg)** — v0.7.0，macOS 14+，Apple 芯片 / Intel 通用
-- **[Windows 下载](https://github.com/blake316026-byte/social-workspace-releases/releases/download/v0.7.0/SocialWorkspace-0.7.0-Windows-x64-Setup.exe)** — v0.7.0，Windows 10 / 11，64 位
+- **[Mac 下载](https://github.com/blake316026-byte/social-workspace-releases/releases/download/v0.7.1/SocialWorkspace-0.7.1-macOS-universal.dmg)** — v0.7.1，macOS 14+，Apple 芯片 / Intel 通用
+- **[Windows 下载](https://github.com/blake316026-byte/social-workspace-releases/releases/download/v0.7.1/SocialWorkspace-0.7.1-Windows-x64-Setup.exe)** — v0.7.1，Windows 10 / 11，64 位
 - **[安卓客户端下载](https://github.com/blake316026-byte/social-workspace-releases/releases/download/v0.7.0/SocialWorkspace-0.7.0-Android.apk)** — v0.7.0，Android 8.0+，可覆盖安装
 - **[iPhone 网页版 / PWA](https://samatayo.cyou/mobile/)** — 已更新，Safari 打开 → 分享 → 添加到主屏幕
+
+v0.7.1：修复断网、超时或后台短暂不可用时误退出登录的问题。保留当前账号与未发送草稿，恢复网络后自动重连；凭据真正过期、撤销或账号停用仍需重新登录。手机网页已同步更新，现有安卓安装包无需重装，点击页面“更新”即可。
 
 v0.7.0：WhatsApp、Instagram 图片与语音同步；语音自动转写为原文并生成中文译文，已完成转写可加入会话总结。图片在手机页面内放大查看，顶部“更新”可重新加载新版。
 
@@ -13,7 +15,7 @@ v0.7.0：WhatsApp、Instagram 图片与语音同步；语音自动转写为原�
 
 打开具体聊天后，账号红标立即更新；点击账号或聊天列表不会清除其他未读消息。Android 保留键盘与输入区修复，允许截图；直接覆盖安装。iPhone 请用 Safari 打开新地址并重新添加到主屏幕。手机版首次打开新域名需要重新登录工作台，原有账号和已同步聊天保留。
 
-[查看 v0.7.0 更新记录与校验文件](https://github.com/blake316026-byte/social-workspace-releases/releases/tag/v0.7.0)
+[查看 v0.7.1 更新记录与校验文件](https://github.com/blake316026-byte/social-workspace-releases/releases/tag/v0.7.1)
 
 <details>
 <summary>使用范围与验证说明</summary>
