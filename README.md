@@ -4,10 +4,10 @@
 
 - **[Mac 下载](https://github.com/blake316026-byte/social-workspace-releases/releases/download/v0.7.5/SocialWorkspace-0.7.5-macOS-universal.dmg)** — v0.7.5，macOS 14+，Apple 芯片 / Intel 通用
 - **[Windows 下载](https://github.com/blake316026-byte/social-workspace-releases/releases/download/v0.7.5/SocialWorkspace-0.7.5-Windows-x64-Setup.exe)** — v0.7.5，Windows 10 / 11，64 位
-- **[安卓客户端下载](https://github.com/blake316026-byte/social-workspace-releases/releases/download/v0.7.0/SocialWorkspace-0.7.0-Android.apk)** — v0.7.0，Android 8.0+，可覆盖安装
-- **[iPhone 网页版 / PWA](https://samatayo.cyou/mobile/)** — 已更新，Safari 打开 → 分享 → 添加到主屏幕
+- **[安卓客户端下载](https://github.com/blake316026-byte/social-workspace-releases/releases/download/v0.7.5/SocialWorkspace-0.7.5-Android.apk)** — v0.7.5，Android 8.0+，可覆盖安装
+- **[iPhone 网页版 / PWA](https://samatayo.cyou/mobile/)** — v0.7.5，Safari 打开 → 分享 → 添加到主屏幕
 
-v0.7.5 增加 WhatsApp 桌面语音的自动转写和翻译。打开旧会话，可补译桌面端仍能读取原音的语音。 修复 Instagram 语音译文未显示的问题。
+v0.7.5 增加 WhatsApp 桌面语音的自动转写和翻译。打开旧会话，可补译桌面端仍能读取原音的语音。修复 Instagram 语音译文未显示的问题。安卓与 iPhone PWA 可显示电脑端已处理的同一条 WhatsApp 语音的转写和译文。
 
 v0.7.4 支持参考同一聊天的最近一两句话及重译。
 
