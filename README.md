@@ -2,12 +2,14 @@
 
 ### [打开四平台下载页面 →](https://blake316026-byte.github.io/social-workspace-releases/)
 
-- **[Mac 下载](https://github.com/blake316026-byte/social-workspace-releases/releases/download/v0.7.4/SocialWorkspace-0.7.4-macOS-universal.dmg)** — v0.7.4，macOS 14+，Apple 芯片 / Intel 通用
-- **[Windows 下载](https://github.com/blake316026-byte/social-workspace-releases/releases/download/v0.7.4/SocialWorkspace-0.7.4-Windows-x64-Setup.exe)** — v0.7.4，Windows 10 / 11，64 位
+- **[Mac 下载](https://github.com/blake316026-byte/social-workspace-releases/releases/download/v0.7.5/SocialWorkspace-0.7.5-macOS-universal.dmg)** — v0.7.5，macOS 14+，Apple 芯片 / Intel 通用
+- **[Windows 下载](https://github.com/blake316026-byte/social-workspace-releases/releases/download/v0.7.5/SocialWorkspace-0.7.5-Windows-x64-Setup.exe)** — v0.7.5，Windows 10 / 11，64 位
 - **[安卓客户端下载](https://github.com/blake316026-byte/social-workspace-releases/releases/download/v0.7.0/SocialWorkspace-0.7.0-Android.apk)** — v0.7.0，Android 8.0+，可覆盖安装
 - **[iPhone 网页版 / PWA](https://samatayo.cyou/mobile/)** — 已更新，Safari 打开 → 分享 → 添加到主屏幕
 
-v0.7.4：WhatsApp 和 Instagram 翻译会参考同一聊天最近一两句。电脑端可重译已加载的消息，手机端可逐条重译。
+v0.7.5 增加 WhatsApp 桌面语音的自动转写和翻译。打开旧会话，可补译桌面端仍能读取原音的语音。 修复 Instagram 语音译文未显示的问题。
+
+v0.7.4 支持参考同一聊天的最近一两句话及重译。
 
 v0.7.3：电脑和手机在回复输入停顿约 400 毫秒后，开始用 Codex 预翻译。同一份草稿点击预览或发送时复用译文。安卓和 iPhone 客户端已更新页面。
 
@@ -21,7 +23,7 @@ v0.7.0：WhatsApp、Instagram 图片与语音同步；语音自动转写为原�
 
 打开具体聊天后，账号红标立即更新；点击账号或聊天列表不会清除其他未读消息。Android 保留键盘与输入区修复，允许截图；直接覆盖安装。iPhone 请用 Safari 打开新地址并重新添加到主屏幕。手机版首次打开新域名需要重新登录工作台，原有账号和已同步聊天保留。
 
-[v0.7.4 更新记录与校验文件](https://github.com/blake316026-byte/social-workspace-releases/releases/tag/v0.7.4) · [v0.7.3 更新记录与校验文件](https://github.com/blake316026-byte/social-workspace-releases/releases/tag/v0.7.3) · [Windows v0.7.2 更新记录与校验文件](https://github.com/blake316026-byte/social-workspace-releases/releases/tag/v0.7.2) · [查看 v0.7.1 更新记录与校验文件](https://github.com/blake316026-byte/social-workspace-releases/releases/tag/v0.7.1)
+[v0.7.5 更新记录与校验文件](https://github.com/blake316026-byte/social-workspace-releases/releases/tag/v0.7.5) · [v0.7.4 更新记录与校验文件](https://github.com/blake316026-byte/social-workspace-releases/releases/tag/v0.7.4) · [v0.7.3 更新记录与校验文件](https://github.com/blake316026-byte/social-workspace-releases/releases/tag/v0.7.3) · [Windows v0.7.2 更新记录与校验文件](https://github.com/blake316026-byte/social-workspace-releases/releases/tag/v0.7.2) · [查看 v0.7.1 更新记录与校验文件](https://github.com/blake316026-byte/social-workspace-releases/releases/tag/v0.7.1)
 
 <details>
 <summary>使用范围与验证说明</summary>
